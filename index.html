@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vellum &amp; Key · Property marketing</title>
-<meta name="description" content="Brochure, social posts and a 15-second reel for every listing, ready within 72 hours. Property marketing for independent UK estate agents.">
+<meta name="description" content="Brochure, social posts and a 15-second reel for every listing, ready within 3 working days. Property marketing for independent UK estate agents.">
 <link rel="canonical" href="https://vellumandkey.co.uk/">
 <meta property="og:title" content="Vellum & Key · Property marketing">
-<meta property="og:description" content="Brochure, social posts and a 15-second reel for every listing, ready within 72 hours.">
+<meta property="og:description" content="Brochure, social posts and a 15-second reel for every listing, ready within 3 working days.">
 <meta property="og:url" content="https://vellumandkey.co.uk/">
 <meta property="og:image" content="https://vellumandkey.co.uk/media/pack-cover.jpg">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -33,6 +33,14 @@ a{color:inherit}
 .btn:hover{background:transparent;color:var(--cream)}
 .btn.ghost{background:transparent;color:var(--ink);border-color:var(--brass)}.btn.ghost:hover{background:var(--brass);color:var(--cream)}
 :focus-visible{outline:2px solid var(--brass2);outline-offset:3px}
+[hidden]{display:none!important}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px}
+.copy{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1px solid rgba(201,169,110,.55);background:transparent;color:inherit;font:500 13.5px 'Montserrat',system-ui,sans-serif;letter-spacing:.03em;cursor:pointer;transition:border-color .2s,color .2s}
+.copy:hover{border-color:var(--brass2);color:var(--brass2)}
+.copy svg{flex:none;width:16px;height:16px}
+.copy .lbl{display:grid}.copy .lbl>span{grid-area:1/1}
+.copy.done .a,.copy:not(.done) .b{visibility:hidden}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -75,6 +83,7 @@ a{color:inherit}
 .hero h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(46px,6.6vw,78px);line-height:1.02;letter-spacing:.005em;margin-bottom:24px}
 .hero h1 em{font-style:italic}
 .hero .lede{font-size:clamp(17px,1.6vw,19px);font-weight:300;color:#e6ded2;margin-bottom:32px}
+.hero .cta{margin-bottom:28px}
 .hero .facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin:auto 0 34px;padding-top:36px;padding:0;list-style:none;font-size:14px;color:#d8d0c4}
 .hero .facts b{display:block;font-family:'Playfair Display',serif;font-weight:400;font-size:26px;color:var(--brass2)}
 .arch{position:relative;justify-self:center;width:min(100%,380px);aspect-ratio:9/15.2;border:1px solid var(--brass2);border-bottom:0;border-radius:190px 190px 0 0;padding:14px 14px 0}
@@ -94,10 +103,13 @@ a{color:inherit}
  <div class="wrap">
   <div>
    <h1>Every listing, presented as it deserves</h1>
-   <p class="lede">A print-ready brochure, three social posts and a 15-second reel for each new instruction, ready within 72 hours. Property marketing for independent UK estate agents.</p>
-   <a class="btn" href="mailto:matt@vellumandkey.co.uk?subject=Sample%20request">Ask for a sample</a>
+   <p class="lede">A print-ready brochure, three social posts and a 15-second reel for each new instruction, ready within 3 working days. Property marketing for independent UK estate agents.</p>
+   <div class="cta">
+    <a class="btn" href="mailto:matt@vellumandkey.co.uk?subject=Sample%20request">Ask for a sample</a>
+    <button class="copy" type="button" data-copy="matt@vellumandkey.co.uk" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="1.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span class="lbl"><span class="a">Copy email address</span><span class="b">Copied</span></span></button>
+   </div>
    <ul class="facts">
-    <li><b>72 hours</b>from listing to finished pack</li>
+    <li><b>3 working days</b>from listing to finished pack</li>
     <li><b>3 formats</b>print, social and video</li>
     <li><b>£195</b>per listing, all included</li>
    </ul>
@@ -173,7 +185,7 @@ a{color:inherit}
   <h2>How it works</h2>
   <ol class="steps">
    <li><h3>Send the listing</h3><p>Email the listing link, or the photos and key details. Nothing to fill in, no software to learn.</p></li>
-   <li><h3>We design the pack</h3><p>Brochure, posts and reel, made from your own photos and branded for your agency, within 72 hours.</p></li>
+   <li><h3>We design the pack</h3><p>Brochure, posts and reel, made from your own photos and branded for your agency, within 3 working days.</p></li>
    <li><h3>You review and use it</h3><p>Check everything, ask for changes, then print, post and share. The files are yours to keep.</p></li>
   </ol>
   <div class="promise"><p><strong>If it isn't right, you don't pay.</strong> Every reel is made from your own listing photos: we add movement, never change the property.</p></div>
@@ -188,6 +200,7 @@ a{color:inherit}
 .card .was s{color:#b9b2a6}
 .card ul{margin:0 0 26px;padding-left:18px;color:#e6ded2;font-size:15.5px}
 .card li{margin-bottom:6px}
+.card.ended ul{margin-bottom:0}
 .small{font-size:13.5px;color:var(--soft)}
 @media(max-width:760px){.price .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -196,20 +209,34 @@ a{color:inherit}
   <div>
    <h2>One price per listing</h2>
    <p style="margin-top:18px">£195 covers the whole pack: brochure, three social posts and the reel. No subscription, no minimum order.</p>
-   <p class="small">Founding rate: the first five agencies to book before 17 January 2027 pay £125 for their first pack, in return for a short testimonial and permission to show the finished pack in our portfolio.</p>
+   <p class="small founding">Founding rate: the first five agencies to book before 17 January 2027 pay £125 for their first pack, in return for a short testimonial and permission to show the finished pack in our portfolio.</p>
   </div>
   <div class="card">
-   <div class="now">£125</div>
-   <p class="was">Founding rate for your first pack · full price <s>£195</s></p>
+   <div class="founding">
+    <div class="now">£125</div>
+    <p class="was">Founding rate for your first pack · full price <s>£195</s></p>
+   </div>
+   <div class="standard" hidden>
+    <div class="now">£195</div>
+    <p class="was">per listing, all included</p>
+   </div>
    <ul>
     <li>Brochure, three social posts and a 15-second reel</li>
-    <li>Ready within 72 hours</li>
+    <li>Ready within 3 working days</li>
     <li>If it isn't right, you don't pay</li>
    </ul>
-   <a class="btn" href="mailto:matt@vellumandkey.co.uk?subject=Founding%20rate">Book a founding pack</a>
+   <div class="cta founding">
+    <a class="btn" href="mailto:matt@vellumandkey.co.uk?subject=Founding%20rate">Book a founding pack</a>
+    <button class="copy" type="button" data-copy="matt@vellumandkey.co.uk" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="1.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span class="lbl"><span class="a">Copy email address</span><span class="b">Copied</span></span></button>
+   </div>
   </div>
  </div>
 </section>
+<script>
+/* The founding rate ends after 23:59 UK time on 17 January 2027. The UK is on GMT in January,
+   so that is 00:00 UTC on 18 January. Without JavaScript the founding rate stays visible. */
+{if(Date.now()>=Date.UTC(2027,0,18)){for(const e of document.querySelectorAll('.founding'))e.hidden=true;document.querySelector('.card .standard').hidden=false;document.querySelector('.card').classList.add('ended')}}
+</script>
 
 <style>
 .about{background:var(--stone)}
@@ -232,6 +259,7 @@ a{color:inherit}
 .contact{background:var(--green);color:var(--cream);text-align:center}
 .contact h2{margin-bottom:18px}
 .contact p{margin:0 auto 28px;color:#e6ded2}
+.contact .cta{justify-content:center}
 .contact .addr{font-family:'Playfair Display',serif;font-size:clamp(20px,2.6vw,26px);color:var(--brass2);margin:22px auto 0}
 .foot{background:#1b2c23;color:#b9b2a6;font-size:13.5px}
 .foot .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between;padding:22px max(5vw,18px)}
@@ -242,7 +270,10 @@ a{color:inherit}
   <svg width="64" height="81" viewBox="0 0 150 190" aria-hidden="true" style="margin-bottom:22px"><use href="#fanlight-rev"/></svg>
   <h2>Arrange a sample</h2>
   <p>Send a link to one of your current listings and we'll show you what its pack could look like, with no obligation.</p>
-  <a class="btn" href="mailto:matt@vellumandkey.co.uk?subject=Sample%20request">Email Matt</a>
+  <div class="cta">
+   <a class="btn" href="mailto:matt@vellumandkey.co.uk?subject=Sample%20request">Email Matt</a>
+   <button class="copy" type="button" data-copy="matt@vellumandkey.co.uk" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="1.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span class="lbl"><span class="a">Copy email address</span><span class="b">Copied</span></span></button>
+  </div>
   <p class="addr">matt@vellumandkey.co.uk</p>
  </div>
 </section>
@@ -253,6 +284,7 @@ a{color:inherit}
 .totop svg{width:20px;height:20px}
 </style>
 <button class="totop" id="totop" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+<p class="sr-only" id="copy-status" role="status"></p>
 <footer class="foot">
  <div class="wrap">
   <span>© 2026 Vellum &amp; Key</span>
@@ -261,6 +293,16 @@ a{color:inherit}
 </footer>
 
 <script>
+{
+ const live=document.getElementById('copy-status');
+ if(navigator.clipboard&&window.isSecureContext)for(const c of document.querySelectorAll('.copy')){
+  c.hidden=false;let t;
+  c.addEventListener('click',async()=>{
+   try{await navigator.clipboard.writeText(c.dataset.copy);c.classList.add('done');live.textContent='Email address copied';clearTimeout(t);t=setTimeout(()=>{c.classList.remove('done');live.textContent=''},2000)}
+   catch{live.textContent='Could not copy. The address is '+c.dataset.copy}
+  });
+ }
+}
 {
  const tt=document.getElementById('totop'),hero=document.querySelector('.hero');
  const tio=new IntersectionObserver(es=>{for(const e of es)tt.classList.toggle('show',!e.isIntersecting)},{threshold:0});tio.observe(hero);
